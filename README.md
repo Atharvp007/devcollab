@@ -194,9 +194,3 @@ npm run dev
 
 ---
 
-## 👨‍💻 Authors & Contributors
-
-| Developer | Information | Links |
-| :--- | :--- | :--- |
-| **Vrushabh Darekar** | B.E. Information Technology<br>Pune Institute of Computer Technology (PICT), Pune | [GitHub](https://github.com/vrushabhdarekar22) • [LinkedIn](https://linkedin.com/in/vrushabh-darekar) |
-| **Harshad Kavade** | B.E. Computer Technology<br>Pune Institute of Computer Technology (PICT), Pune | [GitHub](https://github.com/HarshadKavade) • [LinkedIn](https://www.linkedin.com/in/harshad-kavade-7a1941294/) |
